@@ -1,0 +1,468 @@
+[
+ {
+  "path": "/about",
+  "name": "About",
+  "component": "LAYOUT",
+  "redirect": "/about/index",
+  "meta": {
+   "hideChildrenInMenu": true,
+   "title": "routes.dashboard.about",
+   "orderNo": 23
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "AboutPage",
+    "component": "sys/about/index",
+    "meta": {
+     "title": "routes.dashboard.about",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/client",
+  "name": "client",
+  "component": "LAYOUT",
+  "redirect": "/client/list",
+  "meta": {
+   "orderNo": 11,
+   "hideChildrenInMenu": true,
+   "icon": "fa-solid:desktop",
+   "title": "routes.client.ClientManagement"
+  },
+  "children": [
+   {
+    "path": "list",
+    "name": "ClientList",
+    "component": "client/list/index",
+    "meta": {
+     "icon": "fa-solid:desktop",
+     "title": "routes.client.ClientManagement",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/clientManager",
+  "name": "clientManager",
+  "component": "LAYOUT",
+  "redirect": "/clientManager/index",
+  "meta": {
+   "orderNo": 22,
+   "hideMenu": true,
+   "hideChildrenInMenu": true,
+   "icon": "grommet-icons:drag",
+   "title": "routes.client.ClientManagement"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "ClientManagerIndex",
+    "component": "clientManager/index",
+    "meta": {
+     "title": "routes.client.ClientManagement",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":id",
+    "name": "ClientManagerTab",
+    "component": "clientManager/index",
+    "meta": {
+     "title": "routes.client.ClientManagement",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/dashboard",
+  "name": "Dashboard",
+  "component": "LAYOUT",
+  "redirect": "/dashboard/index",
+  "meta": {
+   "orderNo": 10,
+   "hideChildrenInMenu": true,
+   "ignoreKeepAlive": true,
+   "icon": "fa-solid:tachometer-alt",
+   "title": "routes.dashboard.dashboard"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "DashboardIndex",
+    "component": "dashboard/index/index",
+    "meta": {
+     "icon": "fa-solid:tachometer-alt",
+     "ignoreKeepAlive": true,
+     "title": "routes.dashboard.dashboard",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/download",
+  "name": "Download",
+  "component": "LAYOUT",
+  "redirect": "/download/index",
+  "meta": {
+   "icon": "fa-solid:download",
+   "hideChildrenInMenu": true,
+   "title": "routes.download.download",
+   "orderNo": 13
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "index",
+    "component": "download/index",
+    "meta": {
+     "icon": "fa-solid:download",
+     "title": "routes.download.download"
+    }
+   },
+   {
+    "path": "stage",
+    "name": "stage",
+    "component": "download/stage/index",
+    "meta": {
+     "icon": "fa-solid:download",
+     "title": "routes.download.stage"
+    }
+   },
+   {
+    "path": "stageless",
+    "name": "stageless",
+    "component": "download/stageless/index",
+    "meta": {
+     "icon": "fa-solid:download",
+     "title": "routes.download.stageless"
+    }
+   },
+   {
+    "path": "listen",
+    "name": "listen",
+    "component": "download/listen/index",
+    "meta": {
+     "icon": "fa-solid:download",
+     "title": "routes.download.listen"
+    }
+   },
+   {
+    "path": "ebpf",
+    "name": "ebpf",
+    "component": "download/ebpf/index",
+    "meta": {
+     "icon": "fa-solid:download",
+     "title": "routes.download.ebpf"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/filemanager",
+  "name": "filemanager",
+  "component": "LAYOUT",
+  "redirect": "/filemanager/index",
+  "meta": {
+   "orderNo": 15,
+   "hideMenu": true,
+   "hideChildrenInMenu": true,
+   "icon": "grommet-icons:folder",
+   "title": "routes.filemanager.filemanager"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "filemanagerIndex",
+    "component": "filemanager/index",
+    "meta": {
+     "icon": "grommet-icons:folder",
+     "title": "routes.filemanager.filemanager",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":id",
+    "name": "filemanagerTab",
+    "component": "filemanager/index",
+    "meta": {
+     "icon": "grommet-icons:folder",
+     "title": "routes.filemanager.filemanager",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/listener",
+  "name": "Listener",
+  "component": "LAYOUT",
+  "redirect": "/listener/list",
+  "meta": {
+   "orderNo": 12,
+   "hideChildrenInMenu": true,
+   "icon": "fa-solid:headphones",
+   "title": "routes.listener.ListenerManagement"
+  },
+  "children": [
+   {
+    "path": "list",
+    "name": "ListenerIndex",
+    "component": "listener/list/index",
+    "meta": {
+     "icon": "fa-solid:headphones",
+     "title": "routes.listener.ListenerManagement",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":id",
+    "name": "ListenerTab",
+    "component": "listener/list/index",
+    "meta": {
+     "icon": "fa-solid:headphones",
+     "title": "routes.listener.ListenerManagement",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/pluginrunner",
+  "name": "pluginrunner",
+  "component": "LAYOUT",
+  "redirect": "/pluginrunner/index",
+  "meta": {
+   "orderNo": 18,
+   "hideMenu": false,
+   "hideChildrenInMenu": true,
+   "icon": "grommet-icons:action",
+   "title": "routes.pluginrunner.pluginrunner"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "PluginRunner",
+    "component": "pluginrunner/index",
+    "meta": {
+     "icon": "grommet-icons:action",
+     "title": "routes.pluginrunner.pluginrunner",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":id",
+    "name": "PluginRunnerTab",
+    "component": "pluginrunner/pluginrunTab",
+    "meta": {
+     "icon": "grommet-icons:action",
+     "title": "routes.pluginrunner.pluginrunner",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/screen",
+  "name": "Screen",
+  "component": "LAYOUT",
+  "redirect": "/screen/index",
+  "meta": {
+   "orderNo": 21,
+   "hideMenu": true,
+   "hideChildrenInMenu": true,
+   "icon": "fa-image",
+   "title": "routes.screen.screen"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "ScreenIndex",
+    "component": "screen/index",
+    "meta": {
+     "icon": "fa-image",
+     "title": "routes.screen.screen",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":quality/:id",
+    "name": "ScreenTab",
+    "component": "screen/screenTab",
+    "meta": {
+     "icon": "fa-image",
+     "title": "routes.screen.screen",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/screenshot",
+  "name": "screenshot",
+  "component": "LAYOUT",
+  "redirect": "/screenshot/index",
+  "meta": {
+   "orderNo": 16,
+   "hideMenu": true,
+   "hideChildrenInMenu": true,
+   "icon": "fa-image",
+   "title": "routes.screenshot.screenshot"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "screenshotIndex",
+    "component": "screenshot/index",
+    "meta": {
+     "icon": "fa-image",
+     "title": "routes.screenshot.screenshot",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":id",
+    "name": "screenshotTab",
+    "component": "screenshot/index",
+    "meta": {
+     "icon": "fa-image",
+     "title": "routes.screenshot.screenshot",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/serviceInstall",
+  "name": "serviceInstall",
+  "component": "LAYOUT",
+  "redirect": "/serviceInstall/index",
+  "meta": {
+   "orderNo": 17,
+   "hideMenu": true,
+   "hideChildrenInMenu": true,
+   "icon": "grommet-icons:services",
+   "title": "routes.serviceInstall.serviceInstall"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "serviceInstallIndex",
+    "component": "serviceInstall/index",
+    "meta": {
+     "icon": "grommet-icons:services",
+     "title": "routes.serviceInstall.serviceInstall",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":id",
+    "name": "serviceInstallTab",
+    "component": "serviceInstall/index",
+    "meta": {
+     "icon": "grommet-icons:services",
+     "title": "routes.serviceInstall.serviceInstall",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/setting",
+  "name": "setting",
+  "component": "LAYOUT",
+  "redirect": "/setting/index",
+  "meta": {
+   "orderNo": 20,
+   "hideChildrenInMenu": true,
+   "icon": "fa6-solid:gear",
+   "title": "routes.setting.setting"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "settingIndex",
+    "component": "setting/index",
+    "meta": {
+     "icon": "fa6-solid:gear",
+     "title": "routes.setting.setting",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/terminal",
+  "name": "terminal",
+  "component": "LAYOUT",
+  "redirect": "/terminal/index",
+  "meta": {
+   "orderNo": 14,
+   "hideMenu": true,
+   "hideChildrenInMenu": true,
+   "icon": "fa-terminal",
+   "title": "routes.terminal.terminal"
+  },
+  "children": [
+   {
+    "path": "index",
+    "name": "terminalIndex",
+    "component": "terminal/index",
+    "meta": {
+     "icon": "fa-terminal",
+     "title": "routes.terminal.terminal",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":id",
+    "name": "terminalTab",
+    "component": "terminal/terminalTab",
+    "meta": {
+     "icon": "fa-terminal",
+     "title": "routes.terminal.terminal",
+     "hideMenu": true
+    }
+   }
+  ]
+ },
+ {
+  "path": "/tunnel",
+  "name": "tunnel",
+  "component": "LAYOUT",
+  "redirect": "/tunnel/list",
+  "meta": {
+   "orderNo": 19,
+   "hideChildrenInMenu": true,
+   "icon": "fa-solid:globe",
+   "title": "routes.tunnel.tunnel"
+  },
+  "children": [
+   {
+    "path": "list",
+    "name": "TunnelIndex",
+    "component": "tunnel/list/index",
+    "meta": {
+     "icon": "fa-solid:globe",
+     "title": "routes.tunnel.tunnel",
+     "hideMenu": true
+    }
+   },
+   {
+    "path": ":id",
+    "name": "TunnelTab",
+    "component": "tunnel/list/index",
+    "meta": {
+     "icon": "fa-solid:globe",
+     "title": "routes.tunnel.tunnel",
+     "hideMenu": true
+    }
+   }
+  ]
+ }
+]

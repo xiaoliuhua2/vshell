@@ -1,0 +1,20 @@
+# 编译产物
+agent/dist/
+agent/vshell-agent*
+*.exe
+vshell-rebuild
+vshell-rebuild-*
+
+# 运行期状态
+data/
+download/
+screenshot/
+plugins/*
+
+# 大型运行资源包（单独分发）
+assets/embed_fs/
+
+# 全量自研载荷模板产物
+own_assets/
+
+agent/internal/agent/knock.bpf.o
