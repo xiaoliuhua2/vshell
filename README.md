@@ -43,6 +43,7 @@ VShell 4.9.3 服务端重建（Go 实现）：**服务端 + Web 管理端 + 载�
 - [开发与测试](#开发与测试)
 - [相关文档](#相关文档)
 - [致谢与第三方代码](#致谢与第三方代码)
+- [许可](#许可)
 - [免责声明](#免责声明)
 
 ---
@@ -299,6 +300,8 @@ python3 agent/scripts/build_own_assets.py --agent-dir agent --out own_assets --w
 │   └── .gitkeep               # 模板目录占位（assets/embed_fs/ 或 own_assets/ 被 .gitignore 忽略）
 ├── docs/screenshots/          # README 界面截图
 ├── OWN_PAYLOAD.md             # 全载荷模板构建与说明
+├── LICENSE                    # MIT License（覆盖本项目自有代码）
+├── NOTICE.md                  # 许可范围说明（第三方代码 / 原版衍生素材）
 ├── Makefile
 ├── go.mod / go.sum
 └── README.md
@@ -362,6 +365,14 @@ go test ./...          # 注：TestWindowsInputCursor 依赖显示器 DPI（100%
 - [xtaci/kcp-go](https://github.com/xtaci/kcp-go)（MIT License）：`internal/server/kcp_core.go`、`kcp_fec.go`、`kcp_autotune.go` 及 `agent/` 下对应的 KCP 客户端实现，按上游 v5.6.16 / v5.6.30 行为移植
 - [Binject/go-donut](https://github.com/Binject/go-donut)（BSD-3-Clause）：`internal/server/donut.go` 中 Donut 插件载荷的结构与加密算法
 - 其余 Go 代码、 agent 源码、C/汇编 Stage 与构建脚本均为本仓库独立实现
+
+---
+
+## 许可
+
+- 本项目**自有代码**（服务端 Go 实现、`agent/` 载荷源码、构建脚本与文档）采用 [MIT License](LICENSE)
+- 仓库内移植的第三方开源代码保留原许可（见上方「致谢与第三方代码」）
+- 仓库内引用的**原版衍生素材**（前端静态资源、测试样本等）不适用 MIT，著作权归原权利人，仅作兼容性研究引用 —— 详见 [NOTICE.md](NOTICE.md)
 
 ---
 
